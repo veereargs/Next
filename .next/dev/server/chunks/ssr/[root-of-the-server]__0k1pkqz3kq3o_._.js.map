@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/TRAINER/Desktop/React_JS/Next/app/products/page.js"],"sourcesContent":["import Link from \"next/link\";\r\n\r\n// Server Component: runs on the server, can fetch directly\r\nexport const dynamic = \"force-dynamic\";\r\n\r\nexport default async function Products() {\r\n    const res = await fetch(\"https://jsonplaceholder.typicode.com/posts?_limit=5\");\r\n    if (!res.ok) throw new Error(\"Failed to load\");\r\n    const items = await res.json();\r\n\r\n    return (\r\n        <ul>\r\n            {items.map((p) => (\r\n                <li key={p.id}>\r\n                    <Link href={`/products/${p.id}`}>{p.title}</Link>\r\n                </li>\r\n            ))}\r\n        </ul>\r\n    );\r\n}"],"names":["dynamic","Products","res","fetch","ok","Error","items","json","map","p","href","id","title"],"mappings":";;;;;;;AAAA;;;AAGO,MAAMA,UAAU;AAER,eAAeC;IAC1B,MAAMC,MAAM,MAAMC,MAAM;IACxB,IAAI,CAACD,IAAIE,EAAE,EAAE,MAAM,IAAIC,MAAM;IAC7B,MAAMC,QAAQ,MAAMJ,IAAIK,IAAI;IAE5B,qBACI,8OAAC;kBACID,MAAME,GAAG,CAAC,CAACC,kBACR,8OAAC;0BACG,cAAA,8OAAC,0LAAI;oBAACC,MAAM,CAAC,UAAU,EAAED,EAAEE,EAAE,EAAE;8BAAGF,EAAEG,KAAK;;;;;;eADpCH,EAAEE,EAAE;;;;;;;;;;AAM7B"}}]
+}

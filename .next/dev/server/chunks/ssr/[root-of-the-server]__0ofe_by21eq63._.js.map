@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/TRAINER/Desktop/React_JS/Next/app/products/[id]/page.js"],"sourcesContent":["import { notFound } from \"next/navigation\";\r\n\r\nexport default async function Product({ params }) {\r\n    const { id } = await params; // params is a Promise\r\n    const res = await fetch(`https://jsonplaceholder.typicode.com/posts/${id}`);\r\n    if (!res.ok) notFound();\r\n    const item = await res.json();\r\n\r\n    return (\r\n        <article>\r\n            <h1>{item.title}</h1>\r\n            <p>{item.body}</p>\r\n        </article>\r\n    );\r\n}"],"names":["Product","params","id","res","fetch","ok","item","json","title","body"],"mappings":";;;;;AAAA;AAAA;;;AAEe,eAAeA,QAAQ,EAAEC,MAAM,EAAE;IAC5C,MAAM,EAAEC,EAAE,EAAE,GAAG,MAAMD,QAAQ,sBAAsB;IACnD,MAAME,MAAM,MAAMC,MAAM,CAAC,2CAA2C,EAAEF,IAAI;IAC1E,IAAI,CAACC,IAAIE,EAAE,EAAE,IAAA,iMAAQ;IACrB,MAAMC,OAAO,MAAMH,IAAII,IAAI;IAE3B,qBACI,8OAAC;;0BACG,8OAAC;0BAAID,KAAKE,KAAK;;;;;;0BACf,8OAAC;0BAAGF,KAAKG,IAAI;;;;;;;;;;;;AAGzB"}}]
+}
